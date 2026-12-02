@@ -1,0 +1,68 @@
+TIME MANAGEMENT EDUCATION WEBSITE — PROJECT FILE
+
+Project Title: TimeWise — Time Management Education Website
+Topic: Time management techniques, daily planner and productivity calculator
+
+AIM
+To design and develop an educational website that introduces time-management
+methods and provides simple tools to plan daily tasks and reflect on focused time.
+
+OBJECTIVES
+1. Explain commonly used time-management techniques.
+2. Provide a daily planner to add and track tasks.
+3. Calculate a simple productivity percentage.
+4. Share practical study habits through an interactive checklist.
+5. Demonstrate HTML5, CSS, JavaScript, DOM manipulation and XML.
+
+TECHNOLOGIES USED
+HTML5, external CSS3, Flexbox, CSS Grid, JavaScript, DOM, localStorage and XML.
+
+PAGE DESCRIPTION
+1. Home: introduces the website and links to all sections.
+2. Techniques: explains Pomodoro, time blocking, Eisenhower Matrix,
+   Two-Minute Rule, ABC prioritisation and weekly review.
+3. Daily Planner: allows a user to add tasks, select time and priority,
+   mark tasks complete, delete tasks and clear the list.
+4. Productivity Calculator: calculates focused time as a percentage of
+   planned time and displays a short result message.
+5. Study Tips: gives practical tips and includes a checklist that updates
+   its completion count.
+
+JAVASCRIPT INTERACTIVE FEATURES
+- Mobile navigation menu.
+- Task form validation and dynamic task list using DOM manipulation.
+- Task completion, deletion and clearing, with browser localStorage.
+- Productivity calculation with input validation.
+- Interactive study checklist with a live completion count.
+
+XML
+The resources.xml file contains structured website, page and technique
+information. It is a well-formed XML document with one root element and
+properly nested, quoted attributes and closed tags.
+
+TESTING
+Open each HTML page and check that the navigation links work. On the planner,
+add a task, mark it complete, delete it and refresh the page to verify local
+storage. In the calculator, test valid values, zero planned time and focused
+time greater than planned time. On the Study Tips page, tick and untick
+checklist items. Open resources.xml in a browser or XML editor.
+
+SCREENSHOT OUTPUTS AND FIGURE CAPTIONS
+[Insert the corresponding page screenshot below each caption in the final
+printed document.]
+
+Fig 1: Home page of the TimeWise website.
+Fig 2: Time management techniques page.
+Fig 3: Daily planner page showing task management interface.
+Fig 4: Productivity calculator page showing calculated result.
+Fig 5: Study tips page with interactive checklist.
+
+CONCLUSION
+TimeWise combines learning material with practical planning tools. The project
+demonstrates how HTML, CSS, JavaScript and XML can be used together to create
+a small, responsive and interactive educational website.
+
+GITHUB
+Upload all five HTML files, style.css, script.js, resources.xml, README.txt
+and screenshots folder to a GitHub repository. Keep all files in the same
+project folder so that relative links continue to work.

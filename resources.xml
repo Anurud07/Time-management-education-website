@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<timeManagementResources>
+  <website name="TimeWise" version="1.0">
+    <topic>Time Management Education</topic>
+    <audience>Students and learners</audience>
+    <pages>
+      <page id="home" file="index.html">Introduction and website navigation</page>
+      <page id="techniques" file="techniques.html">Time management methods</page>
+      <page id="planner" file="planner.html">Daily task planner</page>
+      <page id="calculator" file="calculator.html">Productivity calculator</page>
+      <page id="tips" file="tips.html">Study tips and checklist</page>
+    </pages>
+    <techniques>
+      <technique name="Pomodoro" focusMinutes="25" breakMinutes="5"/>
+      <technique name="Time Blocking">Assign activities to planned time slots.</technique>
+      <technique name="Eisenhower Matrix">Prioritise tasks by urgency and importance.</technique>
+      <technique name="Two-Minute Rule">Complete suitable small tasks immediately.</technique>
+    </techniques>
+  </website>
+</timeManagementResources>
